@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797757159062,
+  "lastUpdate": 1797847398844,
   "repoUrl": "https://github.com/Elkrisent/jarvis",
   "entries": {
     "Micro benchmarks": [
@@ -3678,6 +3678,49 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 3.5373496256813976e-7",
             "extra": "mean: 1.2133577621018796 usec\nrounds: 69440"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Tarun Ragunath",
+            "username": "Elkrisent",
+            "email": "144690045+Elkrisent@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "afd6d4b84a0bba5e8f7b5b8f9c7636bcafacdd97",
+          "message": "Merge pull request #44 from Elkrisent/feat/checkpoint-2\n\nCheckpoint 2: Reliability",
+          "timestamp": "2026-10-26T17:54:21Z",
+          "url": "https://github.com/Elkrisent/jarvis/commit/afd6d4b84a0bba5e8f7b5b8f9c7636bcafacdd97"
+        },
+        "date": 1797847398404,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "packages/core/tests/bench/test_bench_backoff_compute.py::test_bench_backoff_compute",
+            "value": 504877.4629378039,
+            "unit": "iter/sec",
+            "range": "stddev: 4.4440947919096e-7",
+            "extra": "mean: 1.980678626812048 usec\nrounds: 25752"
+          },
+          {
+            "name": "packages/core/tests/bench/test_bench_route_template_match.py::test_bench_route_template_match",
+            "value": 151915.80275641006,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000010651829531986532",
+            "extra": "mean: 6.582593659485535 usec\nrounds: 43530"
+          },
+          {
+            "name": "packages/core/tests/bench/test_bench_token_bucket_take.py::test_bench_token_bucket_take",
+            "value": 650381.264322044,
+            "unit": "iter/sec",
+            "range": "stddev: 4.0654358462715676e-7",
+            "extra": "mean: 1.5375596667016505 usec\nrounds: 75729"
           }
         ]
       }
